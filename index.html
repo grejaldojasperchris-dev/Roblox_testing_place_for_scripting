@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roblox Testing Place for Script</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111318;
+      color: #f4f6fb;
+      margin: 0;
+      padding: 24px;
+    }
+    .card {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #1b1f2a;
+      border-radius: 12px;
+      padding: 20px;
+      border: 1px solid #2c3244;
+    }
+    pre {
+      background: #0d0f14;
+      padding: 14px;
+      border-radius: 8px;
+      overflow-x: auto;
+      color: #9be7ff;
+    }
+    button {
+      background: #3b82f6;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Roblox Testing Place for Script</h1>
+    <p>Build showcase and script loader for Roblox testing.</p>
+    <pre id="codeBlock">loadstring(game:HttpGet("https://raw.githubusercontent.com/grejaldojasperchris-dev/Parasol-your-ai-assistant-for-Roblox/main/Parasol-user-friend.AI"))()</pre>
+    <button onclick="copyCode()">Copy Script</button>
+  </div>
+
+  <script>
+    function copyCode() {
+      const text = document.getElementById("codeBlock").innerText;
+      navigator.clipboard.writeText(text);
+      alert("Copied!");
+    }
+  </script>
+</body>
+</html>
